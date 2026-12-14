@@ -1,0 +1,6 @@
+TikTok Pixel by Open Tracked
+Copyright 2026 Open Tracked
+
+This template is a modified version of the TikTok Pixel template for Google Tag Manager,
+https://github.com/tiktok/gtm-template-pixel, licensed under the Apache License 2.0.
+Changes: automatic data layer values, customer details, external ID, click ID and event time.
