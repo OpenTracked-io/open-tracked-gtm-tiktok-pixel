@@ -1,0 +1,5 @@
+homepage: "https://opentracked.io"
+documentation: "https://github.com/OpenTracked-io/open-tracked-gtm-tiktok-pixel#readme"
+versions:
+  - sha: 868054eddd1a62d0a760e8f907f0606726cfff68
+    changeNotes: "First release."
